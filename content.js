@@ -32,7 +32,6 @@ window.PORTFOLIO = {
     { label: "Applying for", value: "Undergraduate study in Neuroscience · United States · Fall 2027" },
     { label: "HSC (Science), 2024", value: "GPA 4.83 / 5.00 · Cumilla Collectorate School and College" },
     { label: "SSC (Science), 2022", value: "GPA 5.00 / 5.00 · Rampur High School" },
-    { label: "English test", value: "Duolingo English Test 120 (December 2026) · retaking December 2026" },
     { label: "Gap year", value: "Clinical research at NICVD, teaching, and community service" }
   ],
 
