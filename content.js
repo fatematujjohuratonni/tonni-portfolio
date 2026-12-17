@@ -12,6 +12,58 @@
 window.PORTFOLIO = {
 
   name: "Fatematuj Johura Tonni",
+
+  /* ============== HOME: FIRST SCREEN ============== */
+  hero: {
+    photo: "assets/photos/redcrescent-portrait.jpg",
+    photoPos: "50% 28%",
+    photoAlt: "Tonni in her red Bangladesh Red Crescent vest and cap, arms folded, smiling",
+    kicker: "Researcher · Volunteer · Future neuroscientist",
+    lines: [
+      "I am a first-generation student from a village in Cumilla, Bangladesh.",
+      "I research youth mental health and heart-disease risk, and I teach, volunteer and run small community projects.",
+      "I want to study neuroscience to understand people more deeply, and to serve them better."
+    ],
+    cv: "assets/docs/Fatematuj_Johura_Tonni_CV.pdf"
+  },
+
+  /* ============== HOME: AT A GLANCE ============== */
+  glance: [
+    { label: "Applying for", value: "Undergraduate study in Neuroscience · United States · Fall 2027" },
+    { label: "HSC (Science), 2024", value: "GPA 4.83 / 5.00 · Cumilla Collectorate School and College" },
+    { label: "SSC (Science), 2022", value: "GPA 5.00 / 5.00 · Rampur High School" },
+    { label: "English test", value: "Duolingo English Test 120 (December 2026) · retaking December 2026" },
+    { label: "Gap year", value: "Clinical research at NICVD, teaching, and community service" }
+  ],
+
+  /* ============== HOME: STATEMENT OF PURPOSE ============== */
+  statement: "I want to study neuroscience because the questions I care about most are about people: why young people carry stress in silence, and why heart patients never connect their daily habits to their hearts. My research has taught me how to ask those questions carefully and to listen to every answer. In college I want to learn the science behind them through lab research in neuroscience, psychology and public health. After my studies, I plan to return to Bangladesh to help patients and to fight the health misconceptions I see in communities like mine.",
+
+  /* ============== HOME: THREE HIGHLIGHTS ============== */
+  highlights: [
+    { title: "Research", image: "assets/photos/nicvd-bedside.jpg", alt: "Tonni interviewing a patient at his bedside in the NICVD cardiology ward",
+      role: "Lead researcher and author", link: "research.html#research",
+      did: "Surveyed 118 young people on the July Revolution and social media, and interviewed heart-attack patients at the National Institute of Cardiovascular Diseases (NICVD).",
+      result: "**3** international conferences · **118** youth surveyed · **109** patients interviewed · paper under review" },
+    { title: "NeuroSynapse", image: "assets/photos/neurosynapse-prize-girl.jpg", alt: "Tonni handing a prize to a schoolgirl in front of a blackboard",
+      role: "Founder", link: "research.html#neurosynapse",
+      did: "Started a youth mental-health and neuroscience project after surveying young people about stress.",
+      result: "**212** youth surveyed · **80** students in competitions · **#1** on Borderless Student Launchpad" },
+    { title: "BioBoost NeuroNutri", image: "assets/photos/seeds-for-hope.jpg", alt: "Women and children holding vegetable seed packets, with Tonni among them",
+      role: "Project lead, with my mother", link: "research.html#bioboost",
+      did: "Bought seeds and saplings with my teaching income for women who lost their crops in the 2024 floods, and followed their harvests.",
+      result: "**20** flood-affected women supported · saplings for village high-school students" }
+  ],
+
+  /* ============== HOME: TOP AWARDS ============== */
+  topAwards: [
+    { title: "Oral Presenter, ISRC 2026", meta: "University of Dhaka · about 20% of 2,363 papers accepted" },
+    { title: "Presenter, ICBS-II 2026", meta: "Istanbul University, Türkiye" },
+    { title: "National Runner-Up, National Science and Technology Fair (3 times)", meta: "With my school team · Best Presenter (individual), 45th Fair" },
+    { title: "National Winner, MFH General Knowledge and Mathematics Olympiad", meta: "Senior category · 2023" },
+    { title: "#1, Borderless Student Launchpad", meta: "For NeuroSynapse" },
+    { title: "Scout Volunteer Award", meta: "Bangladesh Scouts · traffic management after the July 2024 uprising" }
+  ],
   eyebrow: "First-generation student · Intended major: Neuroscience (with interests in Psychology and Biology)",
   cover: "assets/photos/cover.jpg",
   coverAlt: "A collage of twelve photos of Tonni: speaking on stage, receiving awards, volunteering with Red Crescent, painting a mural, and with children during a winter clothes drive",
@@ -32,7 +84,7 @@ window.PORTFOLIO = {
     { kind: "youtube",   label: "YouTube",   handle: "@tonniteaches",            url: "https://www.youtube.com/@tonniteaches" },
     { kind: "facebook",  label: "Facebook",  handle: "fatematuj.johura.tonni",   url: "https://www.facebook.com/fatematuj.johura.tonni.2025" },
     { kind: "instagram", label: "Instagram", handle: "@tonnicissist",            url: "https://www.instagram.com/tonnicissist/" },
-    { kind: "email",     label: "Email",     handle: "fatematujtonni@gmail.com", url: "mailto:fatematujtonni@gmail.com" }
+    { kind: "email",     label: "Email",     handle: "fjohuratonni4@gmail.com", url: "mailto:fjohuratonni4@gmail.com" }
   ],
 
   /* ============== 1. RESEARCH ============== */
@@ -86,14 +138,14 @@ window.PORTFOLIO = {
               { image: "assets/photos/nicvd-ward.jpg", caption: "Each interview covers diet, salt, tobacco, physical activity, and medical history.", alt: "Tonni sitting on a ward bed with a clipboard, talking with a patient" }
             ],
             side: [
-              { type: "stat", value: "109", text: "**patients interviewed as of 22 November 2026.** This study is ongoing, so the number keeps growing. My Common App lists an earlier count because it was written before these interviews." }
+              { type: "stat", value: "109", text: "**patients interviewed** between October and November 2026. The full paper has been submitted to ICSS 2027." }
             ]
           },
           { type: "note", text: "Every photo of a patient or participant on this page is shared with their permission." },
-          { type: "list", title: "What I have found so far", note: "(from the first 54 patients)", items: [
-            "59.3% had high blood pressure.",
-            "40.7% had diabetes.",
-            "42.6% routinely added extra salt to their food."
+          { type: "list", title: "What I found", note: "(109 patients)", items: [
+            "54.1% had high blood pressure and 44.0% had diabetes.",
+            "57.8% added extra raw salt to their food at the table.",
+            "19 of the 20 patients who used smokeless tobacco (jarda or gul) were women."
           ] },
           { type: "h", text: "Working as a team" },
           { type: "p", text: "I started this study alone. The wards are crowded and every interview takes time, so I invited my junior, Shayra, to join me. Now I teach her what I have learned, from how to approach a patient to how to record each answer, and together we reach far more patients than I could on my own. I am grateful she said yes. Leading this study has taught me that good research is rarely a one-person job, and that the best way to keep learning is to bring someone along with you." },
