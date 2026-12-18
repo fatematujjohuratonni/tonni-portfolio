@@ -91,7 +91,7 @@ window.PORTFOLIO = {
     lead: "Before my first conference in Türkiye, I had no idea how research worked. I learned by writing that first abstract, and I have been learning by doing ever since, which is how I learn best.",
     conferences: [
       { name: "2nd International Conference on Bangladesh Studies (ICBS-II)", where: "Istanbul University, Türkiye · 9–10 October 2026", result: "Presented as author", note: "270+ researchers took part" },
-      { name: "2nd International Student Research Conference (ISRC) 2026", where: "University of Dhaka · 27 December 2026", result: "Selected for oral presentation", note: "2,363 papers submitted, about 20% accepted" },
+      { name: "2nd International Student Research Conference (ISRC) 2026", where: "University of Dhaka · 28 December 2026", result: "Selected for oral presentation", note: "2,363 papers submitted, about 20% accepted" },
       { name: "2nd International Conference on Social Sciences: Challenges, Innovation and Development (ICSS 2027)", where: "Sylhet · January 2027", result: "Accepted for presentation", note: "" }
     ],
     projects: [
@@ -100,7 +100,7 @@ window.PORTFOLIO = {
         title: "The July Revolution and Bangladeshi Youth",
         meta: "Lead Researcher and Author · Part of [NeuroSynapse](https://www.instagram.com/_neurosynapse_) · January 2026 – present",
         blocks: [
-          { type: "p", text: "In July 2024, young people in Bangladesh led a movement that changed the country. Most of them followed it and joined it through their phones. I wanted to understand what those weeks did to them, so I designed an anonymous survey in Bangla and English and collected answers from 118 people aged 18 to 30. I did this study on my own: the questions, the outreach, the analysis, and the writing." },
+          { type: "p", text: "In July 2024, young people in Bangladesh led a movement that changed the country. Most of them followed it and joined it through their phones. I wanted to understand what those weeks did to them, so I designed an anonymous survey in Bangla and English and collected answers from 118 people aged 18 to 30 (115 valid after consent screening). I did this study on my own: the questions, the outreach, the analysis, and the writing." },
           { type: "p", text: "The same study answered two different questions, so I presented two different parts of it." },
           { type: "callout", icon: "🗳️", tone: "blue", text: "**At ICBS-II, Istanbul University:** how the July Revolution moved young people to take part in Bangladesh’s national parliamentary election. This was the civic side of the story." },
           { type: "callout", icon: "📱", tone: "purple", text: "**At ISRC 2026, University of Dhaka:** what constant exposure to violence on social media did to young people’s mental health. This was the emotional side of the story." },
@@ -112,10 +112,10 @@ window.PORTFOLIO = {
             ],
             side: [
               { type: "list", title: "What I found", items: [
-                "79.3% saw movement content on social media very often, and 86.2% relied mainly on Facebook.",
-                "73.5% often had intrusive thoughts about disturbing content, 69.9% had trouble concentrating, and 69.6% felt anxious or overwhelmed.",
-                "Those who saw disturbing content very often reported more anxiety than those who saw it less (76.7% compared with 56.4%).",
-                "97.2% want stronger media-literacy education, and 91.7% want mental-health support built into youth and education policy."
+                "94% viewed movement content often or very often, and 88% relied mainly on Facebook.",
+                "74% said disturbing images kept coming back, and about 70% felt anxious, struggled to concentrate, or worried about their safety.",
+                "Every type of exposure was linked to more distress. Sharing and commenting showed the clearest link (ρ = 0.29).",
+                "98% want stronger media-literacy education, and 92% want mental-health support in post-crisis policy."
               ] },
               { type: "p", text: "The young people who carried the movement also carried its weight. My next step is a larger, more balanced sample with validated mental-health scales." },
               { type: "note", text: "Manuscript under review at CPSR Journal. [See the ISRC slides (PDF)](assets/docs/isrc-2026-slides.pdf)" }
